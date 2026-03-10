@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Hide scrollbars but keep scroll functionality */
+* {
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE / Edge */
+}
+
+*::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+/* Print Styles */
+@media print {
+
+    /* Hide everything except the order detail panel content */
+    nav,
+    aside,
+    header,
+    .no-print,
+    [role="button"],
+    button,
+    .flex-shrink-0 {
+        display: none !important;
+    }
+
+    /* Target specific parts of OrdersPage to hide sidebars */
+    .w-\[280px\],
+    .w-\[260px\],
+    .px-6.py-3.bg-white.border-b {
+        display: none !important;
+    }
+
+    /* Reset layout for printing */
+    .flex-1 {
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .h-screen {
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    /* Ensure specific background colors print if needed */
+    body {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}

@@ -1,0 +1,636 @@
+[
+    {
+        "id": "2279454",
+        "company": "TL Flex Holdings LLC",
+        "domicile": "Delaware",
+        "status": "Complete",
+        "placedBy": "Robert Williams",
+        "requester": "Sarah Mitchell",
+        "poExternalId": "2122415485",
+        "requesterEmailId": "sarah.m@tlflex.com",
+        "orderDate": "Mar 10, 2024",
+        "expectedDate": "Mar 20, 2024",
+        "completionDate": "Mar 18, 2024",
+        "serviceLevel": "Standard Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 230,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Order completed",
+                "processedBy": "State_Authority",
+                "description": "The order has been fully processed and completed.",
+                "date": "Mar 18, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 10, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276451",
+        "company": "TL Flex Holdings LLC",
+        "domicile": "Delaware",
+        "status": "Approval Pending",
+        "placedBy": "Name of customer",
+        "requester": "Requester",
+        "poExternalId": "2122415485",
+        "requesterEmailId": "abc@xyz.com",
+        "orderDate": "Mar 20, 2024",
+        "expectedDate": "Mar 26, 2024",
+        "completionDate": "Mar 28, 2024",
+        "serviceLevel": "Same Day Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 230,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 20, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276451",
+        "company": "TL Flex Holdings LLC",
+        "domicile": "Delaware",
+        "status": "In Progress",
+        "placedBy": "John Anderson",
+        "requester": "Emily Carter",
+        "poExternalId": "2122415485",
+        "requesterEmailId": "abc@xyz.com",
+        "orderDate": "Mar 20, 2024",
+        "expectedDate": "Mar 26, 2024",
+        "completionDate": "Mar 28, 2024",
+        "serviceLevel": "Same Day Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 230,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "At State",
+                "processedBy": "State_Member",
+                "description": "The prepared filing or order has been submitted to the appropriate state or government agency.",
+                "date": "Mar 26, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 20, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276450",
+        "company": "TL Flex Holdings LLC",
+        "domicile": "New York",
+        "status": "Draft",
+        "placedBy": "Michael Chen",
+        "requester": "Jessica Brown",
+        "poExternalId": "2122415490",
+        "requesterEmailId": "jessica.b@tlflex.com",
+        "orderDate": "Mar 22, 2024",
+        "expectedDate": "Apr 01, 2024",
+        "completionDate": "",
+        "serviceLevel": "Standard Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 180,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Draft created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been saved as draft.",
+                "date": "Mar 22, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276433",
+        "company": "TL Flex Holdings LLC",
+        "domicile": "California",
+        "status": "Review",
+        "placedBy": "David Park",
+        "requester": "Amanda Foster",
+        "poExternalId": "2122415491",
+        "requesterEmailId": "amanda.f@tlflex.com",
+        "orderDate": "Mar 18, 2024",
+        "expectedDate": "Mar 28, 2024",
+        "completionDate": "",
+        "serviceLevel": "Same Day Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 250,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Under review",
+                "processedBy": "Review_Team",
+                "description": "Order is being reviewed by the team.",
+                "date": "Mar 20, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 18, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276433",
+        "company": "Acme Corp",
+        "domicile": "Texas",
+        "status": "Submitted",
+        "placedBy": "Lisa Wang",
+        "requester": "James Rodriguez",
+        "poExternalId": "2122415492",
+        "requesterEmailId": "james.r@acmecorp.com",
+        "orderDate": "Mar 15, 2024",
+        "expectedDate": "Mar 25, 2024",
+        "completionDate": "",
+        "serviceLevel": "Standard Service",
+        "contact": {
+            "name": "Maria Santos",
+            "role": "Primary",
+            "phone": "2125551234",
+            "email": "maria@vstatefilings.com",
+            "address": "450 Park Avenue Suite 300 New York, NY 10022",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 310,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Submitted to state",
+                "processedBy": "Processing_Team",
+                "description": "Filing has been submitted to the state authority.",
+                "date": "Mar 17, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 15, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2216433",
+        "company": "Acme Corp",
+        "domicile": "Florida",
+        "status": "Created",
+        "placedBy": "Kevin Turner",
+        "requester": "Rachel Kim",
+        "poExternalId": "2122415493",
+        "requesterEmailId": "rachel.k@acmecorp.com",
+        "orderDate": "Mar 25, 2024",
+        "expectedDate": "Apr 04, 2024",
+        "completionDate": "",
+        "serviceLevel": "Same Day Service",
+        "contact": {
+            "name": "Maria Santos",
+            "role": "Primary",
+            "phone": "2125551234",
+            "email": "maria@vstatefilings.com",
+            "address": "450 Park Avenue Suite 300 New York, NY 10022",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 200,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 25, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2216433",
+        "company": "Global Ventures Inc",
+        "domicile": "Nevada",
+        "status": "Query Raised",
+        "placedBy": "Thomas Harris",
+        "requester": "Nicole Adams",
+        "poExternalId": "2122415494",
+        "requesterEmailId": "nicole.a@globalventures.com",
+        "orderDate": "Mar 12, 2024",
+        "expectedDate": "Mar 22, 2024",
+        "completionDate": "",
+        "serviceLevel": "Standard Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 275,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Query raised",
+                "processedBy": "Review_Team",
+                "description": "Additional information requested from the client.",
+                "date": "Mar 16, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 12, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276440",
+        "company": "Global Ventures Inc",
+        "domicile": "Delaware",
+        "status": "Complete",
+        "placedBy": "Sandra Mitchell",
+        "requester": "Brian Cooper",
+        "poExternalId": "2122415495",
+        "requesterEmailId": "brian.c@globalventures.com",
+        "orderDate": "Mar 05, 2024",
+        "expectedDate": "Mar 15, 2024",
+        "completionDate": "Mar 13, 2024",
+        "serviceLevel": "Same Day Service",
+        "contact": {
+            "name": "Maria Santos",
+            "role": "Primary",
+            "phone": "2125551234",
+            "email": "maria@vstatefilings.com",
+            "address": "450 Park Avenue Suite 300 New York, NY 10022",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 230,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Order completed",
+                "processedBy": "State_Authority",
+                "description": "The order has been fully processed and completed.",
+                "date": "Mar 13, 2024"
+            },
+            {
+                "event": "At State",
+                "processedBy": "State_Member",
+                "description": "The prepared filing or order has been submitted to the appropriate state or government agency.",
+                "date": "Mar 08, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 05, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276438",
+        "company": "TL Flex Holdings LLC",
+        "domicile": "New York",
+        "status": "In Progress",
+        "placedBy": "Angela Martinez",
+        "requester": "Christopher Lee",
+        "poExternalId": "2122415496",
+        "requesterEmailId": "chris.l@tlflex.com",
+        "orderDate": "Mar 19, 2024",
+        "expectedDate": "Mar 29, 2024",
+        "completionDate": "",
+        "serviceLevel": "Standard Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 195,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "At State",
+                "processedBy": "State_Member",
+                "description": "The prepared filing or order has been submitted to the appropriate state or government agency.",
+                "date": "Mar 23, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 19, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276425",
+        "company": "Acme Corp",
+        "domicile": "California",
+        "status": "Approval Pending",
+        "placedBy": "Patricia Nelson",
+        "requester": "Steven Wright",
+        "poExternalId": "2122415497",
+        "requesterEmailId": "steven.w@acmecorp.com",
+        "orderDate": "Mar 14, 2024",
+        "expectedDate": "Mar 24, 2024",
+        "completionDate": "",
+        "serviceLevel": "Same Day Service",
+        "contact": {
+            "name": "Maria Santos",
+            "role": "Primary",
+            "phone": "2125551234",
+            "email": "maria@vstatefilings.com",
+            "address": "450 Park Avenue Suite 300 New York, NY 10022",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 260,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            },
+            {
+                "name": "Registered Agent Service",
+                "price": 99,
+                "details": [
+                    "Fee to Appoint Registered Agent to handle necessary government, tax and legal correspondence about your business."
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Awaiting approval",
+                "processedBy": "Approval_Team",
+                "description": "Order is pending approval from the authorized personnel.",
+                "date": "Mar 16, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 14, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2276420",
+        "company": "Global Ventures Inc",
+        "domicile": "Texas",
+        "status": "Submitted",
+        "placedBy": "Daniel Garcia",
+        "requester": "Michelle Thompson",
+        "poExternalId": "2122415498",
+        "requesterEmailId": "michelle.t@globalventures.com",
+        "orderDate": "Mar 11, 2024",
+        "expectedDate": "Mar 21, 2024",
+        "completionDate": "",
+        "serviceLevel": "Standard Service",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [
+            {
+                "name": "State Filing",
+                "price": 310,
+                "details": [
+                    "The filing fee for the application as per the state selected",
+                    "Government fee"
+                ]
+            }
+        ],
+        "orderHistory": [
+            {
+                "event": "Submitted to state",
+                "processedBy": "Processing_Team",
+                "description": "Filing has been submitted to the state authority.",
+                "date": "Mar 14, 2024"
+            },
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 11, 2024"
+            }
+        ]
+    },
+    {
+        "id": "2200013",
+        "company": "ghhhhhhhhhhhhhh",
+        "domicile": "Delaware",
+        "serviceLevel": "Same Day Service",
+        "requester": "hhhhhhhhhhhhh",
+        "requesterEmailId": "hbgh@bhgvgh.com",
+        "placedBy": "bbbbbbbbbbbbbbbbbbb",
+        "poExternalId": "hhhhhhhhhh",
+        "expectedDate": "2026-03-13",
+        "status": "Draft",
+        "contact": {
+            "name": "Alex Englard",
+            "role": "Primary",
+            "phone": "2123874901",
+            "email": "alex@vstatefilings.com",
+            "address": "301 Mill Road Suite U-5 Hewlett, NY 11557",
+            "avatar": ""
+        },
+        "receipt": [],
+        "completionDate": "",
+        "orderDate": "Mar 10, 2026",
+        "orderHistory": [
+            {
+                "event": "Order created",
+                "processedBy": "Customer_Name",
+                "description": "Order has been placed successfully.",
+                "date": "Mar 10, 2026"
+            }
+        ]
+    }
+]
